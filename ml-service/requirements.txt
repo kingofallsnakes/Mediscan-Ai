@@ -1,0 +1,35 @@
+# MediScan AI - ML Service Dependencies
+# FastAPI + PyTorch + Computer Vision + XAI
+
+# Web framework
+fastapi==0.115.0
+uvicorn[standard]==0.32.0
+python-multipart==0.0.12
+
+# ML / Deep Learning
+torch>=2.1.0
+torchvision>=0.16.0
+tensorflow>=2.15.0
+scikit-learn>=1.4.0
+
+# Computer Vision
+opencv-python-headless>=4.9.0
+Pillow>=10.2.0
+
+# Data Processing
+numpy>=1.26.0
+pandas>=2.2.0
+
+# Explainable AI
+grad-cam>=1.4.8
+
+# Validation
+pydantic>=2.6.0
+
+# Environment
+python-dotenv>=1.0.0
+
+# Testing
+pytest>=8.0.0
+httpx>=0.27.0
+pytest-asyncio>=0.23.0

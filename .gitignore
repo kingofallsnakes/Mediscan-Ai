@@ -1,0 +1,71 @@
+# ============================================
+# MediScan AI - Git Ignore
+# ============================================
+
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+.pyo
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Environment files
+.env
+.env.local
+.env.production
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Build outputs
+client/dist/
+server/dist/
+
+# ML model weights (large files)
+ml-service/model_weights/*.pt
+ml-service/model_weights/*.pth
+ml-service/model_weights/*.h5
+ml-service/model_weights/*.onnx
+
+# Datasets (large files)
+ml-service/datasets/
+*.tar.gz
+*.zip
+
+# Logs
+*.log
+logs/
+
+# Testing
+coverage/
+.nyc_output/
+htmlcov/
+.pytest_cache/
+.coverage
+
+# Docker
+docker-compose.override.yml
+
+# OS
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Temporary
+tmp/
+temp/
+*.tmp
+**/.env
