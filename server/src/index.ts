@@ -15,7 +15,10 @@ const app = express();
 
 // ---- Security Middleware ----
 app.use(helmet());
-const allowedOrigins = env.corsOrigin.split(',').map(origin => origin.trim());
+const allowedOrigins = [
+  ...env.corsOrigin.split(',').map(origin => origin.trim()),
+  'https://mediscan-smart-ai.vercel.app'
+];
 
 app.use(cors({
   origin: allowedOrigins.includes('*') ? '*' : allowedOrigins,
