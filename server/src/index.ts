@@ -15,8 +15,10 @@ const app = express();
 
 // ---- Security Middleware ----
 app.use(helmet());
+const allowedOrigins = env.corsOrigin.split(',').map(origin => origin.trim());
+
 app.use(cors({
-  origin: env.corsOrigin,
+  origin: allowedOrigins.includes('*') ? '*' : allowedOrigins,
   credentials: true,
   methods: ['GET', 'POST', 'PUT', 'PATCH', 'DELETE'],
   allowedHeaders: ['Content-Type', 'Authorization'],
