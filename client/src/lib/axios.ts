@@ -1,8 +1,13 @@
 import axios from 'axios';
 import { supabase } from './supabase';
 
+let baseURL = import.meta.env.VITE_API_URL || '/api';
+if (baseURL && !baseURL.endsWith('/api')) {
+  baseURL = `${baseURL.replace(/\/$/, '')}/api`;
+}
+
 const api = axios.create({
-  baseURL: import.meta.env.VITE_API_URL || '/api',
+  baseURL,
   headers: {
     'Content-Type': 'application/json',
   },
